@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5, user-scalable=yes">
+    <title>EternaCapital.id Academy - AI Learning Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- MODERN LOADING SCREEN -->
+    <div id="loading-screen">
+        <div class="loader"></div>
+        <h2>EternaCapital.id Academy</h2>
+        <p>Memuat pengetahuan AI terbaru...</p>
+    </div>
+
+    <!-- MAIN WEBSITE (hidden until loaded) -->
+    <div id="main-content" style="display: none;">
+        <!-- NAVIGATION BAR -->
+        <nav id="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h1>Eterna<span>Capital.id</span> Academy</h1>
+                </div>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#" data-page="home" data-i18n="nav.home">Home</a></li>
+                    <li><a href="#" data-page="ai-basics" data-i18n="nav.basics">AI Basics</a></li>
+                    <li><a href="#" data-page="ai-tools" data-i18n="nav.tools">AI Tools</a></li>
+                    <li><a href="#" data-page="machine-learning" data-i18n="nav.ml">Machine Learning</a></li>
+                    <li><a href="#" data-page="deep-learning" data-i18n="nav.dl">Deep Learning</a></li>
+                    <li><a href="#" data-page="automation" data-i18n="nav.automation">AI Automation</a></li>
+                    <li><a href="#" data-page="prompt" data-i18n="nav.prompt">Prompt Engineering</a></li>
+                    <li><a href="#" data-page="business" data-i18n="nav.business">AI for Business</a></li>
+                    <li><a href="#" data-page="future" data-i18n="nav.future">Future of AI</a></li>
+                    <li><a href="#" data-page="tutorials" data-i18n="nav.tutorials">Tutorials</a></li>
+                    <li><a href="#" data-page="resources" data-i18n="nav.resources">Resources</a></li>
+                </ul>
+                <div class="nav-right">
+                    <!-- LANGUAGE SWITCHER -->
+                    <select id="language-switcher">
+                        <option value="id">🇮🇩 Indonesia</option>
+                        <option value="en">🇬🇧 English</option>
+                    </select>
+                    <!-- HAMBURGER MOBILE -->
+                    <div class="hamburger" id="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- HERO SECTION (only visible on home) -->
+        <section id="hero" class="hero">
+            <div class="hero-content">
+                <h1 data-i18n="hero.title">Selamat Datang di EternaCapital.id Academy</h1>
+                <p data-i18n="hero.subtitle">Platform pembelajaran Artificial Intelligence dan teknologi modern. Kuasai AI dengan materi lengkap dan tools terkini.</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" id="start-learning" data-i18n="hero.start">Start Learning</button>
+                    <button class="btn btn-secondary" id="explore-tools" data-i18n="hero.explore">Explore AI Tools</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- MAIN DYNAMIC CONTENT -->
+        <main id="content-area">
+            <!-- akan diisi oleh JavaScript -->
+        </main>
+
+        <!-- PROFESSIONAL FOOTER -->
+        <footer id="footer">
+            <div class="footer-container">
+                <div class="footer-logo">
+                    <h2>EternaCapital.id Academy</h2>
+                    <p data-i18n="footer.tagline">Masa depan dimulai dengan belajar AI hari ini.</p>
+                </div>
+                <div class="footer-links">
+                    <ul>
+                        <li><a href="#" data-page="home" data-i18n="nav.home">Home</a></li>
+                        <li><a href="#" data-page="ai-basics" data-i18n="nav.basics">AI Basics</a></li>
+                        <li><a href="#" data-page="ai-tools" data-i18n="nav.tools">AI Tools</a></li>
+                        <li><a href="#" data-page="machine-learning" data-i18n="nav.ml">Machine Learning</a></li>
+                    </ul>
+                    <ul>
+                        <li><a href="#" data-page="deep-learning" data-i18n="nav.dl">Deep Learning</a></li>
+                        <li><a href="#" data-page="automation" data-i18n="nav.automation">AI Automation</a></li>
+                        <li><a href="#" data-page="prompt" data-i18n="nav.prompt">Prompt Engineering</a></li>
+                        <li><a href="#" data-page="business" data-i18n="nav.business">AI for Business</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 EternaCapital.id Academy. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- SCROLL PROGRESS BAR -->
+    <div id="progress-bar"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
